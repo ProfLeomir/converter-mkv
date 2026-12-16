@@ -1,0 +1,24 @@
+# Python
+__pycache__/
+*.py[cod]
+*.egg-info/
+.venv/
+venv/
+
+# Segredos, configs locais e bancos
+.env
+*.db
+*.sqlite
+*.sqlite3
+casaguto-auth.json
+
+# Android / APK
+*.keystore
+*.jks
+*.apk
+*.aab
+*.idsig
+local.properties
+.gradle/
+build/
+.idea/
